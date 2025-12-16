@@ -1,0 +1,4 @@
+Student: Diya
+Total Marks: 285.0
+Result: PASS
+
